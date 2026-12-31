@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sureshkonda988.github.io/sitemap.xml
