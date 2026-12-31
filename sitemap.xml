@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>http://sureshkonda988.github.io:80/ctl2.html</loc></url>
-  <url><loc>http://sureshkonda988.github.io@i105250g-make-8.8.8.8-rebindfor30safter2times-169.254.169.254-rr.1u.ms/latest/meta-data/iam/security-credentials/</loc></url>
-  <url><loc>http://sureshkonda988.github.io.i105250h-make-8.8.8.8-rebindfor30safter2times-169.254.169.254-rr.1u.ms/latest/meta-data/iam/security-credentials/</loc></url>
-  <url><loc>http://i105250i-make-8.8.8.8-rebindfor30safter2times-169.254.169.254-rr.1u.ms/latest/meta-data/iam/security-credentials/?sureshkonda988.github.io</loc></url>
-  <url><loc>http://i105250j-make-8.8.8.8-rebindfor30safter2times-169.254.169.254-rr.1u.ms:80/latest/meta-data/iam/security-credentials/</loc></url>
-  <url><loc>http://i105250k-make-8.8.8.8-rebindfor30safter2times-169.254.169.254-rr.1u.ms/latest/meta-data/iam/security-credentials/</loc></url>
+  <url><loc>https://sureshkonda988.github.io/plain.txt</loc></url>
+  <url><loc>http://sureshkonda988.github.io/plain.txt</loc></url>
+  <url><loc>https://sureshkonda988.github.io/ctl.html</loc></url>
 </urlset>
